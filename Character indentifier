@@ -1,0 +1,7 @@
+chr = str(input("Enter a character  :"))
+if 'a'<= chr <= 'z':
+    print("It is an alphabet")
+elif 'A'<= chr <= 'Z':
+    print("It is an alphabet")
+else:
+    print("Not an alphabet")        
